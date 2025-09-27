@@ -1,0 +1,30 @@
+# Godot 4+ specific ignores
+/android/
+
+.godot/
+.import/
+Saved tool settings
+
+.mono/
+export_presets.cfg
+.vscode/
+Editor specific files
+
+*.tres.import
+*.scn.import
+*.escn
+Backup and temp files
+
+*~
+*.bk
+.DS_Store
+Thumbs.db
+
+#############################
+Exported builds
+
+#############################
+Ignore all folders named "bin" or "build"
+
+/bin/
+/build/
